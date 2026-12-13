@@ -251,7 +251,7 @@ p {
     font-size: clamp(15px, 2vw, 19px);
     line-height: 1.75;
     color: var(--text-muted);
-    max-width: 880px;
+    max-width: 820px;
     margin-bottom: 32px;
 }
 
