@@ -246,12 +246,12 @@ p {
     margin-bottom: 16px;
 }
 
-/* Hero paragraph — bigger than normal body text */
+/* Hero paragraph even bigger than normal body text */
 .hero-bio {
     font-size: clamp(15px, 2vw, 19px);
     line-height: 1.75;
     color: var(--text-muted);
-    max-width: 600px;
+    max-width: 880px;
     margin-bottom: 32px;
 }
 
